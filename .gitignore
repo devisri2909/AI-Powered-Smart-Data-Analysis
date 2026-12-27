@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+models/*.pkl
+data/*.csv
+data/*.xlsx
+.DS_Store
